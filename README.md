@@ -18,3 +18,19 @@ Android 10 ou plus récent, processeur 64 bits (arm64). Aucune permission Intern
 
 Les versions sont toutes signées avec le même certificat
 (SHA-256 `8d023a8b…a9eab9`) : Android refuse toute copie modifiée.
+
+## Timer — minuteur de sport
+
+| Version | Fichier | Taille | SHA-256 |
+|---|---|---|---|
+| 0.2 | [Timer-0.2.apk](Timer-0.2.apk) | 2,7 Mo | `357fb1aa9febb148d5e80d893a1bed5364e502aea1fa6373f909765c67f14ad4` |
+
+Compte à rebours par séries et pauses, chiffres géants lisibles de loin, jauge sur le pourtour de l'écran,
+bips et voix de repère, musique (fichiers du téléphone, drive, ou pilotage de Spotify, Deezer…).
+Continue en arrière-plan pendant une séance (notification « séance en cours »).
+Android 8 ou plus récent. Aucune permission Internet.
+
+### Installer ou mettre à jour
+Comme pour Rempart ci-dessus. La 0.2 s'installe par-dessus la 0.1 : réglages conservés.
+
+Certificat de signature du Timer : SHA-256 `1f945680…e6e5b29e`.
