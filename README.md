@@ -34,3 +34,23 @@ Android 8 ou plus récent. Aucune permission Internet.
 Comme pour Rempart ci-dessus. La 0.2 s'installe par-dessus la 0.1 : réglages conservés.
 
 Certificat de signature du Timer : SHA-256 `1f945680…e6e5b29e`.
+
+## Trouve-moi — retrouver son téléphone à la voix (prototype)
+
+| Version | Fichier | Taille | SHA-256 |
+|---|---|---|---|
+| 0.1 | [TrouveMoi-0.1.apk](TrouveMoi-0.1.apk) | 9,6 Mo | `a2895150a0568f4d62d4eb6a8a99f4af3cab0f9a937f88a106821ae24562e8e3` |
+
+Le téléphone sonne quand il entend une phrase enregistrée, dite par une voix enregistrée (la sienne ou celle d'un proche).
+Chaque voix enregistre 3 prises par phrase ; l'appli reconnaît ensuite la phrase et la personne.
+Sonne sur le canal « alarme » : fonctionne en mode silencieux et en mode avion. Écoute écran éteint (notification « Trouve-moi écoute »).
+Android 8 ou plus récent. Aucune permission Internet : tout est calculé sur le téléphone.
+
+### Installer
+Comme pour Rempart ci-dessus. Puis, pour que l'écoute ne soit pas coupée en arrière-plan :
+- **Oppo (ColorOS)** : Paramètres › Applis › Gestion des applis › Trouve-moi › Utilisation de la batterie › autoriser l'activité en arrière-plan et le lancement automatique.
+- **LG** : Paramètres › Applis et notifications › ⋮ › Accès spécial › Exclusions de l'économie d'énergie › Trouve-moi.
+
+Après un redémarrage du téléphone, relancer l'écoute à la main (règle d'Android).
+
+Version prototype, signée avec un certificat de développement (SHA-256 `2e4eec4b…04e8375a`).
