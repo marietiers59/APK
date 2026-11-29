@@ -39,12 +39,17 @@ Certificat de signature du Timer : SHA-256 `1f945680…e6e5b29e`.
 
 | Version | Fichier | Taille | SHA-256 |
 |---|---|---|---|
-| 0.2 | [TrouveMoi-0.2.apk](TrouveMoi-0.2.apk) | 7,3 Mo | `f1610d21911a7987f30e4a423abe2ad2a1d370356231339372fd928b035a225a` |
+| 0.3 | [TrouveMoi-0.3.apk](TrouveMoi-0.3.apk) | 68,5 Mo | `ca7b09d3f75a9346eb49d6b0798112215bf1aeeacbb125f4a5609b453d3b514d` |
 
 Le téléphone sonne quand il entend une phrase enregistrée, dite par une voix enregistrée (la sienne ou celle d'un proche).
 Chaque voix enregistre 3 prises par phrase ; l'appli reconnaît ensuite la phrase et la personne.
 Sonne sur le canal « alarme » : fonctionne en mode silencieux et en mode avion. Écoute écran éteint (notification « Trouve-moi écoute »).
 Android 8 ou plus récent. Aucune permission Internet : tout est calculé sur le téléphone.
+
+**Nouveau en 0.3 : mémo d'objets** (désactivé par défaut, onglet Mémo). En arrivant chez soi (Wi-Fi de la box, Bluetooth ou zone GPS),
+le téléphone demande « Où allez-vous déposer vos clés ? » ; on répond en maintenant un bouton, la dictée est reconnue hors-ligne.
+Déposer ne demande rien ; relire le lieu demande l'empreinte (ou le code du téléphone) puis un code 2FA (Google Authenticator, Aegis…).
+Aussi pour le portefeuille et les lunettes. Les lieux restent chiffrés sur le téléphone. L'APK embarque le modèle de dictée française, d'où sa taille.
 
 ### Installer
 Comme pour Rempart ci-dessus. Puis, pour que l'écoute ne soit pas coupée en arrière-plan :
@@ -53,7 +58,7 @@ Comme pour Rempart ci-dessus. Puis, pour que l'écoute ne soit pas coupée en ar
 
 Après un redémarrage du téléphone, relancer l'écoute à la main (règle d'Android).
 
-Les versions suivantes s'installeront **par-dessus** la 0.2 : voix, phrases et réglages conservés.
-La 0.1 (certificat de développement) a été retirée : si elle est installée, la désinstaller une fois avant d'installer la 0.2.
+La 0.3 s'installe **par-dessus** la 0.2 (même certificat) : voix, phrases et réglages conservés.
+La 0.1 (certificat de développement) a été retirée : si elle est installée, la désinstaller une fois avant d'installer la 0.3.
 
 Certificat de signature de Trouve-moi : SHA-256 `26f28a8c…5bd2c9`.
