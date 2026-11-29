@@ -39,7 +39,7 @@ Certificat de signature du Timer : SHA-256 `1f945680…e6e5b29e`.
 
 | Version | Fichier | Taille | SHA-256 |
 |---|---|---|---|
-| 0.1 | [TrouveMoi-0.1.apk](TrouveMoi-0.1.apk) | 9,6 Mo | `a2895150a0568f4d62d4eb6a8a99f4af3cab0f9a937f88a106821ae24562e8e3` |
+| 0.2 | [TrouveMoi-0.2.apk](TrouveMoi-0.2.apk) | 7,3 Mo | `f1610d21911a7987f30e4a423abe2ad2a1d370356231339372fd928b035a225a` |
 
 Le téléphone sonne quand il entend une phrase enregistrée, dite par une voix enregistrée (la sienne ou celle d'un proche).
 Chaque voix enregistre 3 prises par phrase ; l'appli reconnaît ensuite la phrase et la personne.
@@ -53,4 +53,7 @@ Comme pour Rempart ci-dessus. Puis, pour que l'écoute ne soit pas coupée en ar
 
 Après un redémarrage du téléphone, relancer l'écoute à la main (règle d'Android).
 
-Version prototype, signée avec un certificat de développement (SHA-256 `2e4eec4b…04e8375a`).
+Les versions suivantes s'installeront **par-dessus** la 0.2 : voix, phrases et réglages conservés.
+La 0.1 (certificat de développement) a été retirée : si elle est installée, la désinstaller une fois avant d'installer la 0.2.
+
+Certificat de signature de Trouve-moi : SHA-256 `26f28a8c…5bd2c9`.
